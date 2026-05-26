@@ -2,10 +2,19 @@ package com.kulwanttank.intentra.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// Primary: Deep indigo-violet
+val IntentraPrimary = Color(0xFF6750A4)
+val IntentraOnPrimary = Color(0xFFFFFFFF)
+val IntentraPrimaryContainer = Color(0xFFEADDFF)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+// Secondary: Teal-cyan
+val IntentraSecondary = Color(0xFF00BCD4)
+val IntentraOnSecondary = Color(0xFFFFFFFF)
+val IntentraSecondaryContainer = Color(0xFFCCF2F7)
+
+// Tertiary: Warm amber
+val IntentraTertiary = Color(0xFFFFB74D)
+
+// Surface tones for dark mode
+val IntentraSurfaceDark = Color(0xFF1C1B1F)
+val IntentraSurfaceVariantDark = Color(0xFF49454F)
